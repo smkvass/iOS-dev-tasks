@@ -22,31 +22,40 @@ Networking is implemented using `URLSession`, and JSON responses are decoded usi
 Screenshots of all application screens and states are included below.
 
 ### 1. Welcome Screen
-![Welcome Screen](Screenshots/welcome.png)
+<img width="379" height="761" alt="welcome" src="https://github.com/user-attachments/assets/9af90095-ac6d-4292-b897-1bd2bdc46fce" />
+
 
 ### 2. Discover Screen
-![Discover Screen](Screenshots/discover.png)
+<img width="379" height="765" alt="discover" src="https://github.com/user-attachments/assets/1475ab8f-637c-4e6a-b8d2-9fb597c090ce" />
+
 
 ### 3. Films Screen
-![Films Screen](Screenshots/films.png)
+<img width="382" height="760" alt="films" src="https://github.com/user-attachments/assets/4304d4ab-5f66-4e45-ab01-020f280daee7" />
+
 
 ### 4. Search Screen
-![Search Screen](Screenshots/search.png)
+<img width="377" height="760" alt="search" src="https://github.com/user-attachments/assets/2b3611a3-62d1-4392-8edc-b1342e8dd0e9" />
+
 
 ### 5. Film Details Screen
-![Film Details Screen](Screenshots/film-details.png)
+<img width="377" height="765" alt="film detail" src="https://github.com/user-attachments/assets/39abdcd3-7ef9-4f7d-92f6-055e0b67499d" />
+
 
 ### 6. Favorites Screen
-![Favorites Screen](Screenshots/favorites.png)
+<img width="379" height="765" alt="favorites" src="https://github.com/user-attachments/assets/2d0e78b4-5fff-47d6-bef3-b922fd32555a" />
+
 
 ### 7. Rating Screen
-![Rating Screen](Screenshots/rating.png)
+<img width="377" height="767" alt="rating" src="https://github.com/user-attachments/assets/23c50d0b-ae6f-4ec1-be04-6c84f8426062" />
+
 
 ### 8. Loading State
-![Loading State](Screenshots/loading.png)
+<img width="378" height="764" alt="loading" src="https://github.com/user-attachments/assets/033c95b5-ac49-4643-960c-382b92c91c4d" />
+
 
 ### 9. Error State
-![Error State](Screenshots/error.png)
+<img width="379" height="766" alt="error" src="https://github.com/user-attachments/assets/26ae0f27-adb4-471d-bbbb-2b3a6bd9af42" />
+
 
 ## Swift Packages
 
