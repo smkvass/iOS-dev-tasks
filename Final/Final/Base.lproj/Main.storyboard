@@ -547,9 +547,6 @@ A little closer to yours.</string>
                                 <rect key="frame" x="18" y="166.66666666666666" width="365" height="64"/>
                                 <color key="barTintColor" red="0.89728515620000004" green="0.81749005480000003" blue="0.71357364649999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <textInputTraits key="textInputTraits"/>
-                                <connections>
-                                    <outlet property="delegate" destination="heg-ej-xPM" id="EME-De-LHz"/>
-                                </connections>
                             </searchBar>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="g1D-uj-kVd">
                                 <rect key="frame" x="206" y="243" width="170" height="49"/>
@@ -594,6 +591,15 @@ A little closer to yours.</string>
                                 <color key="textColor" red="0.076853835110000004" green="0.18522260269999999" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 <nil key="highlightedColor"/>
                             </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="r1o-Hk-RTW">
+                                <rect key="frame" x="18" y="166" width="365" height="65"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain"/>
+                                <connections>
+                                    <segue destination="rJE-p7-zor" kind="show" id="zFJ-Z8-2Ki"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="UIc-5E-xGr"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
@@ -903,7 +909,7 @@ A little closer to yours.</string>
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Title" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OfE-Gg-RnS">
-                                <rect key="frame" x="26" y="450" width="290" height="39"/>
+                                <rect key="frame" x="26" y="450" width="290" height="47"/>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="290" id="eEJ-Hz-YyI"/>
                                 </constraints>
